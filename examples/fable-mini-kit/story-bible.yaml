@@ -1,0 +1,278 @@
+meta:
+  title_bn: "টুনটুনির ছাতা"
+  title_en: "Tuntuni's Umbrella"
+  slug: "tuntunir-chhata"
+  lane: fable
+  target_runtime_min: 22
+  audience: "family"
+  language: "bn"
+  logline: "A tiny tailor bird mocked for sewing leaf umbrellas must turn her biggest umbrella into a rescue craft when a monsoon flood traps a village school."
+  emotional_promise: "Viewers laugh at the small hero, ache when the flood rises, cheer when the umbrella saves everyone, and leave believing small preparation matters."
+  theme: "Small hands that prepare today can shelter a whole village tomorrow."
+  originality_note: "Original story, characters, names, and scenes; no reference material reused."
+
+hook:
+  cold_open_seconds: 14
+  title_in_seconds: 14
+  title_hold_seconds: 6
+  cold_open_image: "Night flood; a giant stitched leaf umbrella glides across drowned paddy like a boat, a brass lantern swinging from its bamboo mast."
+  cold_open_question: "Who is steering a tiny umbrella through a whole village's flood?"
+  title_card_image: "The umbrella-boat rides a wave in front of a bending mango tree; title in cream and mango-gold Bengali lettering."
+  first_sound_motif: "Three soft needle-pricks followed by a low bamboo-flute note."
+
+beats:
+  - id: 1
+    name: "Cold Open"
+    start: "00:00"
+    end: "00:14"
+    purpose: "Show the impossible image of a leaf umbrella as a rescue boat and ask who is inside."
+    must_have: ["Flooded paddy", "Giant stitched umbrella-boat", "Lantern on bamboo mast", "A tiny silhouetted rower"]
+  - id: 2
+    name: "Title Card"
+    start: "00:14"
+    end: "00:20"
+    purpose: "Name the promise over living storm art."
+    must_have: ["Title at 14.0 s", "Bending mango tree", "Rain and lantern glow"]
+  - id: 3
+    name: "Ordinary World and Bond"
+    start: "00:20"
+    end: "03:20"
+    purpose: "Introduce Banshpara, Tuntuni's umbrella stall, Maya's belief, and the village's laughter."
+    must_have: ["Tuntuni sewing a leaf with spider-silk thread", "Maya buying a tiny umbrella", "Bhola the langur mocking her", "Ramu warning that frogs are singing off-key"]
+  - id: 4
+    name: "Disruption"
+    start: "03:20"
+    end: "06:00"
+    purpose: "The monsoon breaks early; the old sluice gate jams; water rises around the school."
+    must_have: ["Cloudburst", "Frogs fleeing", "Ramu's cracked clay pot overflowing", "Maya and children trapped at school"]
+  - id: 5
+    name: "Escalation"
+    start: "06:00"
+    end: "15:00"
+    purpose: "Three trials: small umbrella fails; giant umbrella raft is built; storm tears the sail mid-crossing."
+    must_have: ["Trial 1: Tuntuni's small umbrella flips in the wind", "Trial 2: Ramu's clay pots + bamboo + stitched leaves make a raft", "Trial 3: Bhola steals the raft for a joyride and gets swept toward the school", "Tuntuni stitches the torn sail while clinging to the mast"]
+  - id: 6
+    name: "Dark Night"
+    start: "15:00"
+    end: "17:00"
+    purpose: "The raft reaches the school; the roof is collapsing; the sluice gate is still jammed; Bhola is trapped under a beam."
+    must_have: ["Rain peak", "School roof cracking", "Bhola's fear of water", "Tuntuni's moment of doubt"]
+  - id: 7
+    name: "Clever Turn"
+    start: "17:00"
+    end: "20:30"
+    purpose: "The umbrella becomes a dome shelter and its bamboo mast becomes a lever that opens the sluice gate."
+    must_have: ["Umbrella opened over the roof", "Bamboo mast wedged into the sluice gate", "Village pulls together on spider-silk ropes", "Water drains; Bhola is freed"]
+  - id: 8
+    name: "Payoff, Moral, CTA"
+    start: "20:30"
+    end: "22:00"
+    purpose: "Dawn reunion; Bhola returns the umbrella; Tuntuni opens an umbrella school; closing song and CTA."
+    must_have: ["Maya hugs Tuntuni", "Bhola's apology", "Ramu's line about small stitches", "Final song reprises needle-prick motif", "Natural CTA"]
+
+characters:
+  - name_bn: "টুনটুনি"
+    name_en: "Tuntuni"
+    role: "hero"
+    want: "To prove her stitched umbrellas are useful."
+    need: "To trust that small, careful work matters even when others laugh."
+    flaw: "Doubts herself and over-prepares instead of acting."
+    secret: "Her spider-silk stitching can hold a grown langur's weight."
+    voice: "Bright, quick, earnest; blurts questions; repeats 'একটুখানি হলেও' when nervous."
+    silhouette: "Tiny teardrop bird with an upright needle tail and a red thread spool at her waist."
+    palette: ["#6B8E3D", "#F2C14E", "#E07A3F", "#C8453D", "#2B2B2B"]
+    signature_prop: "Bamboo needle and red spider-silk spool"
+    relationship: "Loves Maya like a little sister; is mocked by Bhola; is quietly watched over by Ramu."
+  - name_bn: "মায়া"
+    name_en: "Maya"
+    role: "partner"
+    want: "To keep the village school open and her friends safe."
+    need: "To speak up for what she believes in."
+    flaw: "Impatient; sometimes acts before thinking."
+    secret: "She has been secretly mending the school roof with Tuntuni's spare leaves."
+    voice: "Clear, bright, direct; short sentences."
+    silhouette: "Nine-year-old girl with two braids, a mustard-yellow frock, and a slate tucked under one arm."
+    palette: ["#F2C14E", "#2F6FB0", "#7A3E2B", "#FFF3D6"]
+    signature_prop: "School slate"
+    relationship: "Tuntuni's first customer and fiercest defender."
+  - name_bn: "ভোলা"
+    name_en: "Bhola"
+    role: "trickster"
+    want: "To be admired as the strongest, funniest langur in Banshpara."
+    need: "To earn respect by helping instead of showing off."
+    flaw: "Greedy, lazy, afraid of deep water."
+    secret: "He secretly keeps one of Tuntuni's tiny umbrellas in his tree hollow."
+    voice: "Booming, theatrical, laughs at his own jokes; calls everyone 'ছোট্ট বাবু'."
+    silhouette: "Long-limbed grey langur with a cocked tail and a mango-red scarf."
+    palette: ["#8A8F98", "#3B3F46", "#D6453D", "#F4B942"]
+    signature_prop: "Stolen mango-red scarf"
+    relationship: "Mocks Tuntuni, then owes her his life."
+  - name_bn: "রমু কুমোর"
+    name_en: "Ramu the Potter"
+    role: "ally"
+    want: "To finish his last batch of monsoon pots before his knees give out."
+    need: "To pass on his craft and trust the young."
+    flaw: "Gruﬀ, pessimistic, hates being thanked."
+    secret: "He has been baking hidden clay floats into his pots for years, preparing for a flood."
+    voice: "Low, dry, slow; short grumpy sentences with a soft ending."
+    silhouette: "Broad old man with a white stubble, clay-stained lungi, and a cracked pot under one arm."
+    palette: ["#B45F3F", "#D9A15B", "#5C4A3A", "#FFF3D6"]
+    signature_prop: "Cracked clay pot"
+    relationship: "Grumpy mentor to Tuntuni; old friend of Maya's grandfather."
+  - name_bn: "টিয়া পিসি"
+    name_en: "Tia Pishi"
+    role: "witness"
+    want: "To know everyone's business first."
+    need: "To learn when to speak and when to help."
+    flaw: "Gossipy, dramatic."
+    secret: "She is the one who rings the school bell when danger comes."
+    voice: "High, fast, sing-song."
+    silhouette: "Round green parrot with a purple sari hem and a brass bell."
+    palette: ["#4F9D5D", "#7A3E9D", "#F4B942"]
+    signature_prop: "Brass school bell"
+    relationship: "Village chorus; ultimately rallies the neighbours."
+
+escalation_ladder:
+  - trial: 1
+    attacker_or_obstacle: "First storm gust at the pond"
+    tactic: "Wind flips Tuntuni's small umbrella and tosses her into the reeds"
+    counter_tactic: "Ramu points out that one leaf is a roof, not a boat; many leaves stitched together might float"
+    what_changes: "Tuntuni realizes scale is the problem, not the idea."
+  - trial: 2
+    attacker_or_obstacle: "Rising flood and Bhola's theft"
+    tactic: "Bhola takes the giant umbrella-raft for a joyride and is swept toward the school"
+    counter_tactic: "Tuntuni and Maya use Ramu's clay floats and spider-silk ropes to chase him; they reach the school"
+    what_changes: "Bhola becomes a victim they must rescue; the raft proves it can carry weight."
+  - trial: 3
+    attacker_or_obstacle: "Storm peak, collapsing roof, jammed sluice gate"
+    tactic: "Wind tears the leaf sail; the roof beam pins Bhola; water keeps rising"
+    counter_tactic: "Tuntuni stitches the tear mid-storm, opens the umbrella as a dome over the school, and uses the bamboo mast as a lever to lift the sluice gate"
+    what_changes: "Everyone sees the umbrella is not just a roof or a boat; it is a tool that can protect and release."
+
+rule_sheet: []
+
+clue_payoff_ledger:
+  - clue: "Spider-silk thread stretches but does not snap"
+    planted_at: "00:50, Tuntuni mends Maya's kite string"
+    setup_as: "ordinary detail / craft joke"
+    payoff: "Holds the raft together and later pulls the sluice-gate lever"
+    paid_at: "18:40, climax"
+  - clue: "Ramu's clay pots have tiny air holes"
+    planted_at: "03:00, Ramu scolds Maya for peeking into his kiln"
+    setup_as: "grumpy quirk"
+    payoff: "The pots become floats under the umbrella raft"
+    paid_at: "09:10, raft build"
+  - clue: "The sluice gate has a rusted lifting ring shaped like a hook"
+    planted_at: "04:20, Maya's slate drawing of the school and gate"
+    setup_as: "school lesson decoration"
+    payoff: "The curved end of Tuntuni's bamboo mast fits the ring and lifts the gate"
+    paid_at: "19:20, lever payoff"
+  - clue: "Frogs leave the pond and climb the school steps"
+    planted_at: "03:40, Bhola complains they are noisy"
+    setup_as: "comic nuisance"
+    payoff: "Early flood warning; Tia Pishi rings the school bell"
+    paid_at: "05:00, flood breaks"
+  - clue: "Bhola secretly keeps a tiny umbrella in his tree hollow"
+    planted_at: "02:30, quick pan as he leaves"
+    setup_as: "background gag"
+    payoff: "He uses it to shield the youngest child when the roof cracks"
+    paid_at: "16:10, dark night"
+  - clue: "The school roof leaks in the exact spot where Maya mends it"
+    planted_at: "02:00, Maya hides a patch with her slate"
+    setup_as: "childish guilt"
+    payoff: "Tuntuni knows the roof's weak beam and where to place the umbrella dome"
+    paid_at: "17:30, turn"
+
+point_of_view_flip:
+  threat_frame: ""
+  human_detail: ""
+  compassionate_reframe: ""
+
+color_script:
+  - act: "1 Ordinary World"
+    dominant: "Mango leaf green #2E7D4F"
+    support: "Sky blue #6FB7E8 + sunlit earth #D9A15B"
+    accent: "Mango gold #F4B942 + sindoor red #D6453D"
+    practical_light: "Morning sun, warm rim light"
+  - act: "2 Disruption"
+    dominant: "Storm slate #33415C"
+    support: "Deep rain indigo #1D2A44 + desaturated green #2E5B4F"
+    accent: "Cold lightning #E8F4FF + one warm window #FFB347"
+    practical_light: "Lightning flashes, distant window"
+  - act: "3 Night / Separation"
+    dominant: "Deep rain indigo #1D2A44"
+    support: "Night foliage #1F4A44 + river blue #2F6FB0"
+    accent: "Firefly gold #F4B942 + lantern amber #FFB347"
+    practical_light: "Brass lantern on umbrella mast"
+  - act: "4 Climax / Dawn"
+    dominant: "Peach dawn #F2B880"
+    support: "New leaf green #6DB36B + soft sky #9CC9E8"
+    accent: "Mango gold #F4B942 + cream #FFF3D6"
+    practical_light: "Rising sun, wet reflections"
+
+audio_plan:
+  narrator_voice: "Warm, wry Bengali storyteller; 78–82 words/min; smiles in the voice; slows before the flood."
+  character_voices:
+    - "Tuntuni: bright, quick, earnest, mid-high pitch."
+    - "Bhola: booming, theatrical, self-satisfied, mid pitch with comic slides."
+    - "Ramu: dry, low, slow, grumpy with a soft ending."
+    - "Maya: clear, direct, bright child voice."
+    - "Tia Pishi: high, fast, sing-song gossip."
+  ghost_voice: ""
+  music_palette: ["Bansuri", "Harmonium", "Dotara", "Ektara", "Light tabla", "Pizzicato strings", "Glockenspiel", "Warm pads"]
+  motifs:
+    - "Tuntuni's needle-prick motif: three soft plucks + flute note"
+    - "Bhola's swagger: bassoon-like woodwind + tabla ticks"
+    - "Flood theme: low strings + frame drum"
+    - "Final song: needle-prick motif expanded into a 35-second village anthem"
+  key_sound_motif: "Three needle pricks (tick-tick-tick) followed by a rising bansuri note"
+  final_song_or_echo: "35-second closing song 'ছোট্ট সুতো, বড় ছাতা' reprising the needle-prick motif"
+  loudness_target: "-14 LUFS integrated, <= -1.0 dBTP, LRA 5-7 LU"
+  dead_air_rule: "No gap > 1.2 s; continuous ambience/music bed"
+
+hero_shots:
+  - id: "H1"
+    time: "05:00"
+    description: "Cloudburst transforms the sunny village into a storm world in one continuous 8-second shot."
+    why_it_stuns: "Colour script flips live on screen while Tuntuni's tiny stall is blown inside out."
+  - id: "H2"
+    time: "09:10"
+    description: "The giant umbrella raft is assembled: clay pots, bamboo, stitched leaves, spider-silk ropes."
+    why_it_stuns: "A tactile construction montage where every planted prop clicks into place."
+  - id: "H3"
+    time: "14:20"
+    description: "Tuntuni climbs the mast in the storm and stitches the torn sail while the raft plunges through a wave."
+    why_it_stuns: "Physical action, wind, rain, cloth, and a tiny hero against a huge force."
+  - id: "H4"
+    time: "17:30"
+    description: "The umbrella opens into a glowing dome over the collapsing school roof; lantern light catches the rain."
+    why_it_stuns: "The film's central image pays off the title, the craft, and the colour script in one frame."
+  - id: "H5"
+    time: "19:20"
+    description: "The bamboo mast levers open the rusted sluice gate; water roars out; the village pulls together on silk ropes."
+    why_it_stuns: "A mechanical payoff staged with clear silhouettes and a huge release of tension."
+
+packaging:
+  title_variants:
+    - "টুনটুনির ছাতা | ঝড়ে ডুবে যাওয়া গ্রামকে বাঁচাল এক ছোট্ট পাখি | বাংলা কার্টুন ২০২৭"
+    - "সবাই হাসল ছোট্ট ছাতাটা দেখে | তারপর বন্যার রাতে যা হলো | Bangla Cartoon Golpo"
+    - "টুনটুনি ও বিশাল ছাতা | তিনটা ছানা আর একটা গ্রামের গল্প | বাংলা কার্টুন Story"
+  thumbnail_concepts:
+    - "A: Tuntuni stands at the bow of the giant leaf umbrella-boat, needle raised, storm behind; three chicks and Maya huddle under the dome."
+    - "B: Split composition: laughing langur on the left, giant glowing umbrella dome over the flooded school on the right."
+    - "C: Extreme close-up of Tuntuni's determined face under a leaf hood, giant waves and a tiny lantern behind."
+  thumbnail_text_bn: "ছোট্ট ছাতা\nবড় বন্যা"
+  description_hook_bn: "সবাই হাসত টুনটুনির ছোট্ট পাতার ছাতা দেখে। কিন্তু ঝড় যখন গ্রাম ডুবিয়ে দিল, তখন সেই ছাতাই হয়ে উঠল একমাত্র ভরসা।"
+  moral_or_question_bn: "গল্পের শিক্ষা: আজকের ছোট্ট প্রস্তুতিই কাল পুরো গ্রামকে বাঁচাতে পারে।"
+  tags: ["বাংলা কার্টুন", "বাংলা কার্টুন ২০২৭", "bangla cartoon", "bangla cartoon 2027", "bengali moral stories", "bangla golpo", "pakhir golpo", "moral story bangla", "tuntuni", "tailor bird story", "bangla animation", "গ্রামের গল্প", "ছোটদের গল্প", "bangla cartoon story"]
+  chapters: ["0:00 ঝড়ের রাত", "0:14 শিরোনাম", "0:20 শান্ত বাঁশপাড়া", "3:20 প্রথম বৃষ্টি", "6:00 ছোট ছাতার পরাজয়", "9:10 বিশাল ছাতা", "14:20 ঝড়ের মাঝে সেলাই", "17:30 ছাতার গম্বুজ", "19:20 বাঁধ খুলল", "20:30 নতুন ভোর"]
+  shorts_concepts:
+    - "Cold open: 18 s of the umbrella-boat in the flood, ends on 'who is steering?'"
+    - "Clue payoff: 25 s build montage of the clay pots + bamboo + silk rope, cut before the lever reveal."
+    - "Comic beat: 15 s of Bhola mocking the umbrellas, then a wave hits him; loopable."
+  end_screen_suggestion: "Same-lane fable about a different small hero; subscribe card over the dawn umbrella school."
+
+qa:
+  target_score: 80
+  hard_fails: []
+  notes: "Story bible only; no film has been produced from this example."

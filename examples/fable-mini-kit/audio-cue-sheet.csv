@@ -1,0 +1,9 @@
+cue_id,start_sec,duration_sec,type,speaker,text_or_action,emotion,voice_direction,ambience,music,sfx,loudness_note
+A001,0.0,3.0,ambience,,"Night flood, rain, lantern clink","eerie, vast",,"Flood rush, low storm drone, rain + water + lantern clink",Flood drone -24 LUFS,,Ambience -22 LUFS; music -24 LUFS
+A002,3.0,7.0,narration,NARRATOR,"Opening two lines: the village is underwater, yet a giant leaf umbrella drifts through the storm; a brass lantern swings from its mast, and a handful of wet feathers steers it.",hushed wonder,"Low, slow, pause before 'এক মুঠো ভেজা পালক'","Flood rush, rain","Low drone, flute, flood theme -24 LUFS","Rain, water",Voice -16 LUFS short-term; music ducks 4 dB
+A003,10.0,4.0,sfx,,Lightning reveals the tiny umbrella-boat alone on the flood,awe,,Rain,Flood drone,Thunder crack + rain swell,Thunder peak -6 dBFS
+A004,14.0,6.0,music_hit,,Title card 'টুনটুনির ছাতা',warm adventure,,Rain bed,Title motif full,Low boom + shimmer + bansuri,Music -16 LUFS; true peak <= -1 dBTP
+A005,20.0,5.0,music,,Dawn over Banshpara,warm hope,,"Morning birds, wind, chimes",Hero theme -20 LUFS,Cycle bell + cowbell,Ambience -26 LUFS; music -20 LUFS
+A006,29.5,4.0,dialogue,TUNTUNI,"Pitches her tiny umbrellas: light, tight, not a drop gets through","bright, eager","Quick, bright, smile in the voice","Birds, leaf rustle, pizzicato",Hero theme + needle ticks,,Voice -16 LUFS; 300 ms pause after line
+A007,37.0,4.0,dialogue,TIA_PISHI,Teases Tuntuni: even the rain laughs at her leaf umbrellas,"sing-song, teasing","High, fast, playful","Birds, leaf rustle","Light pizzicato, music drops -3 dB",,Comic beat; no music hit on punchline
+A008,45.0,5.0,dialogue,MAYA,Says she will buy one because the school roof leaks; Tuntuni's umbrellas are needed,"firm, kind","Clear, direct, warm","Birds, soft breeze","Hero theme warms, lifts +2 dB",,Emotional anchor; voice -15 LUFS

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local renders and analysis
+films/
+renders/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.aif
+*.psd
+*.aep
+*.drp
+*.blend1
+.analysis/
+bcs_qa_*/
+qa_*.json

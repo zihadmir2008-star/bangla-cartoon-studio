@@ -1,0 +1,9 @@
+cue_id,start_sec,duration_sec,type,speaker,text_or_action,emotion,voice_direction,ambience,music,sfx,loudness_note
+A001,0.0,3.0,ambience,,"Night river, empty ferry, moonlit ghat",eerie stillness,,"River lap, low drone, rope creak + insects",Low drone -26 LUFS,,Ambience -24 LUFS; drone -26 LUFS
+A002,3.0,5.5,sfx,,"Brass bell rings once, twice, three times; long tail over water",dread,,River lap,Low drone,Bell 1-2-3,Bell peaks -8 dBFS; long reverb tail
+A003,8.5,5.5,narration,NARRATOR,"Midnight; no one at the ghat; wet footprints on the ferry planks; the rule: when the third bell rings, row, do not ask who sits behind you","low, measured dread","Close, slow, pause before 'জিজ্ঞেস করো না'","Rain begins, water","Low drone, bell tail",Wick hiss + water drip,Voice -16 LUFS short-term; music ducks 4 dB
+A004,14.0,10.0,music_hit,,Title card 'মধ্যরাতের খেয়া',haunting,,Rain bed,Title theme,Low boom + bell + flute,Music -16 LUFS; true peak <= -1 dBTP
+A005,24.0,5.0,music,,Morning at Padmar Char; schoolboat crosses,false calm,,"River, oars, children",Warm dotara theme,School bell twice,Ambience -26 LUFS; music -20 LUFS
+A006,33.5,4.0,dialogue,NAREN,Warns Bipin not to cross the old ghat at night; mentions the wreck of the Moyna ferry,"nervous, quick","Mid-high, fast, nervous laugh","River, oars",Dotara stops on 'ময়না নৌকার',School bell clink,Voice -16 LUFS
+A007,41.5,4.0,dialogue,SABITRI,Tells Bipin not to go to the ghat tonight; storm is coming; third bell means no boat,sharp worry,"Warm mid, quick, frightened","Wind, window rattle",Low strings enter,,Voice -15 LUFS; leave 300 ms after line
+A008,45.5,4.5,music_hit,,Third bell; ghost appears at the steps with a lantern,chill,,Rain,Ghost motif -20 LUFS,Bell 3 + flame hiss,No jump-scare spike

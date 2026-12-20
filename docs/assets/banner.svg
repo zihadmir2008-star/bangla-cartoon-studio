@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Bangla Cartoon Studio</title>
+  <desc id="desc">A premium production system for long-form Bengali 2D animated stories: moral animal fables and rural folk horror.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081126"/>
+      <stop offset="0.55" stop-color="#0E2461"/>
+      <stop offset="1" stop-color="#17378B"/>
+    </linearGradient>
+    <linearGradient id="leftPanel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#081126"/>
+      <stop offset="0.78" stop-color="#081126" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#081126" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E1"/>
+      <stop offset="1" stop-color="#F4E8C1"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F4E8C1" stop-opacity="0.42"/>
+      <stop offset="0.55" stop-color="#F4E8C1" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#F4E8C1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17378B"/>
+      <stop offset="0.5" stop-color="#0E2461"/>
+      <stop offset="1" stop-color="#081126"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F4B942"/>
+      <stop offset="1" stop-color="#FFD97A"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6DB36B"/>
+      <stop offset="1" stop-color="#2E7D4F"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="smallGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Night sky -->
+  <rect width="1600" height="560" fill="url(#bg)"/>
+  <g fill="#F4E8C1" opacity="0.55">
+    <circle cx="880" cy="70" r="1.6"/><circle cx="950" cy="120" r="1.1"/><circle cx="1030" cy="54" r="1.4"/>
+    <circle cx="1120" cy="150" r="1.2"/><circle cx="1210" cy="86" r="1.8"/><circle cx="1320" cy="42" r="1.2"/>
+    <circle cx="1430" cy="130" r="1.5"/><circle cx="1500" cy="70" r="1.1"/><circle cx="980" cy="190" r="1"/>
+    <circle cx="1380" cy="205" r="1.1"/><circle cx="1550" cy="230" r="1.4"/><circle cx="845" cy="160" r="1"/>
+  </g>
+
+  <!-- Moon -->
+  <circle cx="1310" cy="150" r="150" fill="url(#moonGlow)"/>
+  <circle cx="1310" cy="150" r="72" fill="url(#moon)"/>
+  <circle cx="1288" cy="130" r="10" fill="#E7D7A8" opacity="0.5"/>
+  <circle cx="1332" cy="170" r="14" fill="#E7D7A8" opacity="0.38"/>
+  <circle cx="1320" cy="112" r="6" fill="#E7D7A8" opacity="0.45"/>
+
+  <!-- Far bank -->
+  <path d="M760 330 C880 310 1010 322 1120 314 C1240 305 1380 318 1600 300 L1600 370 L760 370 Z" fill="#102A52"/>
+  <path d="M760 345 C900 332 1030 342 1160 334 C1300 326 1440 338 1600 326 L1600 390 L760 390 Z" fill="#0C1F42"/>
+  <!-- Palm silhouettes -->
+  <g fill="#0A1936">
+    <rect x="1030" y="270" width="7" height="62" rx="3"/>
+    <path d="M1034 272 C1010 258 992 262 978 274 C998 270 1014 274 1032 282 Z"/>
+    <path d="M1034 272 C1056 254 1078 258 1092 270 C1072 266 1054 272 1036 282 Z"/>
+    <path d="M1034 272 C1022 250 1004 242 986 244 C1006 250 1020 262 1030 282 Z"/>
+    <path d="M1034 272 C1048 248 1068 240 1086 244 C1066 250 1050 262 1038 282 Z"/>
+    <rect x="1470" y="262" width="8" height="70" rx="3"/>
+    <path d="M1474 264 C1448 250 1428 254 1414 266 C1436 262 1454 268 1472 276 Z"/>
+    <path d="M1474 264 C1498 246 1522 250 1538 262 C1516 258 1496 266 1476 276 Z"/>
+    <path d="M1474 264 C1462 240 1442 232 1422 236 C1444 242 1460 254 1470 276 Z"/>
+    <path d="M1474 264 C1490 240 1512 232 1532 236 C1510 242 1492 254 1478 276 Z"/>
+  </g>
+
+  <!-- River -->
+  <rect x="760" y="372" width="840" height="188" fill="url(#river)"/>
+  <!-- Moon reflection -->
+  <g fill="#F4E8C1" opacity="0.62">
+    <rect x="1272" y="386" width="76" height="5" rx="2.5"/>
+    <rect x="1284" y="400" width="52" height="4" rx="2"/>
+    <rect x="1296" y="414" width="28" height="4" rx="2"/>
+    <rect x="1306" y="428" width="9" height="4" rx="2" opacity="0.8"/>
+  </g>
+  <g fill="#6FA8D9" opacity="0.25">
+    <rect x="860" y="408" width="150" height="3" rx="1.5"/>
+    <rect x="1010" y="448" width="110" height="3" rx="1.5"/>
+    <rect x="1420" y="462" width="120" height="3" rx="1.5"/>
+    <rect x="930" y="500" width="180" height="3" rx="1.5"/>
+    <rect x="1370" y="512" width="150" height="3" rx="1.5"/>
+  </g>
+
+  <!-- Bridge silhouette -->
+  <g fill="#061020">
+    <rect x="790" y="320" width="810" height="12" rx="4"/>
+    <rect x="790" y="342" width="810" height="10" rx="4"/>
+    <!-- posts -->
+    <rect x="820" y="278" width="9" height="86" rx="3"/>
+    <rect x="950" y="278" width="9" height="86" rx="3"/>
+    <rect x="1080" y="278" width="9" height="86" rx="3"/>
+    <rect x="1210" y="278" width="9" height="86" rx="3"/>
+    <rect x="1340" y="278" width="9" height="86" rx="3"/>
+    <rect x="1470" y="278" width="9" height="86" rx="3"/>
+    <rect x="1570" y="278" width="9" height="86" rx="3"/>
+    <!-- top rail -->
+    <rect x="820" y="300" width="760" height="5" rx="2.5"/>
+    <!-- cross braces -->
+    <path d="M829 350 L950 392 L950 350 Z M950 350 L1080 392 L1080 350 Z M1080 350 L1210 392 L1210 350 Z M1210 350 L1340 392 L1340 350 Z M1340 350 L1470 392 L1470 350 Z" opacity="0.9"/>
+    <!-- supports into water -->
+    <rect x="850" y="350" width="10" height="70" rx="3"/>
+    <rect x="1140" y="350" width="10" height="70" rx="3"/>
+    <rect x="1430" y="350" width="10" height="70" rx="3"/>
+    <rect x="1560" y="350" width="10" height="70" rx="3"/>
+  </g>
+  <!-- bridge rope line -->
+  <path d="M820 300 Q900 316 950 300 Q1015 318 1080 300 Q1145 318 1210 300 Q1275 318 1340 300 Q1405 318 1470 300 Q1520 314 1580 300" fill="none" stroke="#061020" stroke-width="3" opacity="0.8"/>
+
+  <!-- Lanterns on bridge -->
+  <g>
+    <line x1="1000" y1="286" x2="1000" y2="306" stroke="#061020" stroke-width="3"/>
+    <circle cx="1000" cy="322" r="36" fill="#FFB347" opacity="0.22" filter="url(#softGlow)"/>
+    <rect x="990" y="308" width="20" height="28" rx="5" fill="#FFB347"/>
+    <rect x="988" y="306" width="24" height="5" rx="2" fill="#081126"/>
+    <rect x="993" y="334" width="14" height="4" rx="2" fill="#081126"/>
+    <line x1="1000" y1="344" x2="1000" y2="420" stroke="#FFB347" stroke-width="2" opacity="0.22"/>
+
+    <line x1="1390" y1="286" x2="1390" y2="306" stroke="#061020" stroke-width="3"/>
+    <circle cx="1390" cy="322" r="30" fill="#FFB347" opacity="0.18" filter="url(#softGlow)"/>
+    <rect x="1381" y="309" width="18" height="25" rx="5" fill="#FFB347"/>
+    <rect x="1379" y="307" width="22" height="5" rx="2" fill="#081126"/>
+    <rect x="1384" y="332" width="12" height="4" rx="2" fill="#081126"/>
+  </g>
+
+  <!-- Ghost-like white sari figure (original, abstract silhouette) -->
+  <g opacity="0.92">
+    <circle cx="1210" cy="294" r="34" fill="#CFE9E4" opacity="0.22" filter="url(#smallGlow)"/>
+    <!-- hair bun and hair mass -->
+    <circle cx="1210" cy="263" r="9" fill="#081126"/>
+    <path d="M1210 267 C1194 267 1188 279 1189 294 C1190 302 1194 308 1200 309 L1220 309 C1226 308 1230 302 1231 294 C1232 279 1226 267 1210 267 Z" fill="#0A1936"/>
+    <!-- face -->
+    <path d="M1210 271 C1201 271 1197 280 1197 290 C1197 300 1202 306 1210 306 C1218 306 1223 300 1223 290 C1223 280 1219 271 1210 271 Z" fill="#EAF7F3"/>
+    <!-- saree body -->
+    <path d="M1199 305 C1184 322 1178 348 1174 374 C1190 381 1232 381 1248 374 C1244 348 1238 322 1223 305 Z" fill="#CFE9E4"/>
+    <path d="M1178 354 C1194 363 1230 363 1246 354" fill="none" stroke="#B83B3B" stroke-width="4" opacity="0.9"/>
+    <path d="M1200 306 C1206 332 1214 356 1218 378" fill="none" stroke="#9FC7C9" stroke-width="2.5" opacity="0.7"/>
+    <!-- eyes and small bindi -->
+    <circle cx="1203" cy="290" r="2.2" fill="#0E2461"/>
+    <circle cx="1217" cy="290" r="2.2" fill="#0E2461"/>
+    <circle cx="1210" cy="282" r="2.2" fill="#B83B3B"/>
+    <!-- arm and lantern -->
+    <path d="M1232 324 C1242 330 1248 338 1248 346" fill="none" stroke="#CFE9E4" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="1248" cy="360" r="22" fill="#FFB347" opacity="0.22" filter="url(#smallGlow)"/>
+    <line x1="1248" y1="348" x2="1248" y2="354" stroke="#081126" stroke-width="2"/>
+    <rect x="1239" y="352" width="18" height="24" rx="5" fill="#FFB347"/>
+    <rect x="1237" y="350" width="22" height="4" rx="2" fill="#081126"/>
+    <rect x="1242" y="374" width="12" height="4" rx="2" fill="#081126"/>
+  </g>
+
+  <!-- Fable hint: leaf umbrella boat with tiny lantern on the river -->
+  <g transform="translate(805 438)">
+    <ellipse cx="120" cy="56" rx="118" ry="10" fill="#061020" opacity="0.55"/>
+    <path d="M8 38 C40 8 200 8 232 38 C190 56 50 56 8 38 Z" fill="url(#leaf)"/>
+    <path d="M22 38 C62 26 178 26 218 38" fill="none" stroke="#1B4D3E" stroke-width="3" opacity="0.7"/>
+    <path d="M40 38 C66 31 174 31 200 38" fill="none" stroke="#A8D98A" stroke-width="2" opacity="0.55"/>
+    <line x1="120" y1="22" x2="120" y2="-42" stroke="#D9A15B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="120" cy="-46" r="24" fill="#FFB347" opacity="0.2" filter="url(#softGlow)"/>
+    <rect x="112" y="-58" width="16" height="22" rx="5" fill="#F4B942"/>
+    <rect x="110" y="-60" width="20" height="4" rx="2" fill="#081126"/>
+    <path d="M54 -4 C66 -24 94 -26 104 -8 C94 -14 70 -14 54 -4 Z" fill="#F2C14E"/>
+    <circle cx="86" cy="-20" r="13" fill="#6B8E3D"/>
+    <circle cx="82" cy="-23" r="2.2" fill="#081126"/>
+    <path d="M94 -19 L106 -16 L94 -13 Z" fill="#E07A3F"/>
+    <path d="M76 -30 C78 -40 86 -40 88 -30" fill="none" stroke="#C8453D" stroke-width="3" stroke-linecap="round"/>
+    <rect x="72" y="-10" width="8" height="12" rx="3" fill="#C8453D"/>
+  </g>
+
+  <!-- Left dark panel for text -->
+  <rect width="980" height="560" fill="url(#leftPanel)"/>
+
+  <!-- Content -->
+  <g font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif">
+    <!-- Eyebrow -->
+    <g transform="translate(84 86)">
+      <rect x="0" y="0" width="44" height="4" rx="2" fill="#F4B942"/>
+      <text x="60" y="8" fill="#F4B942" font-size="17" font-weight="700" letter-spacing="4">PRODUCTION SKILL · V1.0</text>
+    </g>
+
+    <!-- Title -->
+    <text x="80" y="190" fill="#FFF8E1" font-size="82" font-weight="800" letter-spacing="-1.5">Bangla Cartoon</text>
+    <text x="80" y="276" fill="#F4B942" font-size="82" font-weight="800" letter-spacing="-1.5">Studio</text>
+
+    <!-- Bengali line -->
+    <text x="84" y="326" fill="#CFE9E4" font-size="25" font-weight="600">বাংলা কার্টুন স্টুডিও · গল্প থেকে পর্দা পর্যন্ত</text>
+
+    <!-- Tagline -->
+    <text x="84" y="376" fill="#D7E3F4" font-size="21">A production system for 15–30 minute Bengali 2D animated stories.</text>
+    <text x="84" y="406" fill="#9FB4D4" font-size="19">Moral animal fables · Rural folk horror · Match the DNA. Exceed the craft.</text>
+
+    <!-- Chips -->
+    <g font-size="16" font-weight="700">
+      <rect x="84" y="442" width="190" height="42" rx="21" fill="#F4B942" opacity="0.14" stroke="#F4B942" stroke-opacity="0.55"/>
+      <text x="106" y="469" fill="#FFD97A">14s COLD OPEN</text>
+
+      <rect x="288" y="442" width="196" height="42" rx="21" fill="#CFE9E4" opacity="0.1" stroke="#CFE9E4" stroke-opacity="0.4"/>
+      <text x="310" y="469" fill="#CFE9E4">9 CUTS / MIN</text>
+
+      <rect x="498" y="442" width="172" height="42" rx="21" fill="#6DB36B" opacity="0.14" stroke="#6DB36B" stroke-opacity="0.55"/>
+      <text x="520" y="469" fill="#A8E0A2">−14 LUFS</text>
+
+      <rect x="684" y="442" width="184" height="42" rx="21" fill="#FFB347" opacity="0.12" stroke="#FFB347" stroke-opacity="0.5"/>
+      <text x="706" y="469" fill="#FFC978">3–5 HERO SHOTS</text>
+    </g>
+
+    <!-- small footer -->
+    <text x="84" y="522" fill="#7F94B5" font-size="15" letter-spacing="1.2">TWO LANES · NINE REFERENCES · SIX SCRIPTS · TWO WORKED MINI-KITS</text>
+  </g>
+
+  <!-- decorative film sprocket edge right -->
+  <g fill="#FFF8E1" opacity="0.12">
+    <rect x="1568" y="24" width="10" height="18" rx="3"/><rect x="1568" y="72" width="10" height="18" rx="3"/>
+    <rect x="1568" y="120" width="10" height="18" rx="3"/><rect x="1568" y="168" width="10" height="18" rx="3"/>
+    <rect x="1568" y="216" width="10" height="18" rx="3"/><rect x="1568" y="264" width="10" height="18" rx="3"/>
+    <rect x="1568" y="312" width="10" height="18" rx="3"/><rect x="1568" y="360" width="10" height="18" rx="3"/>
+    <rect x="1568" y="408" width="10" height="18" rx="3"/><rect x="1568" y="456" width="10" height="18" rx="3"/>
+    <rect x="1568" y="504" width="10" height="18" rx="3"/>
+  </g>
+</svg>

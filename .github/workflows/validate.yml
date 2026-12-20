@@ -1,0 +1,50 @@
+name: Validate skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scripts/requirements.txt
+
+      - name: Validate skill structure, links, YAML, CSV, and scripts
+        run: python scripts/validate_skill.py
+
+      - name: Smoke test runtime estimator
+        run: |
+          python scripts/estimate_runtime.py --lane fable --words 1850
+          python scripts/estimate_runtime.py --lane horror --script examples/horror-mini-kit/script.md
+
+      - name: Smoke test script-to-voice-cues
+        run: |
+          python scripts/script_to_voice_cues.py --script examples/fable-mini-kit/script.md --lane fable --out /tmp/fable-cues.csv
+          python scripts/script_to_voice_cues.py --script examples/horror-mini-kit/script.md --lane horror --out /tmp/horror-cues.csv
+
+      - name: Smoke test project scaffolding
+        run: |
+          python scripts/new_project.py --lane fable --title-bn "টুনটুনির ছাতা" --title-en "Tuntuni's Umbrella" --runtime 22 --out /tmp/proj-fable
+          python scripts/new_project.py --lane horror --title-bn "মধ্যরাতের খেয়া" --title-en "The Midnight Ferry" --runtime 16 --out /tmp/proj-horror
+
+      - name: Smoke test QA and contact-sheet CLIs
+        run: |
+          python scripts/qa_video.py --help
+          python scripts/build_contact_sheet.py --help

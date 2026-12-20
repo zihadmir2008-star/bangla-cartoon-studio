@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" role="img" aria-labelledby="ptitle pdesc">
+  <title id="ptitle">The Bangla Cartoon Studio ten-phase pipeline</title>
+  <desc id="pdesc">Ten phases from intake to publish and learn, grouped into story and design, production, and release, each with an artifact and a gate.</desc>
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081126"/>
+      <stop offset="1" stop-color="#10224A"/>
+    </linearGradient>
+    <filter id="pshadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#020714" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="580" rx="28" fill="url(#pbg)"/>
+  <g font-family="'Segoe UI', 'Noto Sans', Arial, sans-serif">
+    <text x="64" y="62" fill="#F4B942" font-size="16" font-weight="700" letter-spacing="3.5">PRODUCTION SYSTEM</text>
+    <text x="64" y="106" fill="#FFF8E1" font-size="42" font-weight="800">The ten-phase pipeline</text>
+    <text x="64" y="138" fill="#9FB4D4" font-size="19">Every phase ends with a concrete artifact and a gate. Lock the animatic before spending on assets.</text>
+
+    <!-- Row labels -->
+    <g font-size="13" font-weight="700" letter-spacing="1.5">
+      <rect x="64" y="162" width="22" height="4" rx="2" fill="#F4B942"/>
+      <text x="96" y="169" fill="#FFD97A">01 · STORY &amp; DESIGN — phases 0–4</text>
+      <rect x="64" y="356" width="22" height="4" rx="2" fill="#6DB36B"/>
+      <text x="96" y="363" fill="#A8E0A2">02 · PRODUCTION — phases 5–7</text>
+      <rect x="1000" y="356" width="22" height="4" rx="2" fill="#CFE9E4"/>
+      <text x="1032" y="363" fill="#CFE9E4">03 · RELEASE — phases 8–9</text>
+    </g>
+
+    <!-- Row 1: phases 0-4 -->
+    <g filter="url(#pshadow)">
+      <g transform="translate(64 196)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#F4B942"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">0</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Intake</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: project brief</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: lane + promise + runtime</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#F4B942"/>
+      </g>
+      <g transform="translate(376 196)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#F4B942"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">1</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Story</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: story bible + clue ledger</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: hook, escalation, payoff</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#F4B942"/>
+      </g>
+      <g transform="translate(688 196)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#F4B942"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">2</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Script</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: script + voice cues</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: read-aloud + word budget</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#F4B942"/>
+      </g>
+      <g transform="translate(1000 196)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#F4B942"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">3</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Visual dev</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: model sheets + palette</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: silhouette + style frame</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#F4B942"/>
+      </g>
+      <g transform="translate(1312 196)">
+        <rect width="224" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#F4B942"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">4</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Animatic</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: shot list + timed cut</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: 14s hook + 9 cuts/min</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#F4B942"/>
+      </g>
+    </g>
+
+    <!-- Row 2: phases 5-9 -->
+    <g filter="url(#pshadow)">
+      <g transform="translate(64 390)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#6DB36B"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">5</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Assets</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: layered library + voices</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: consistency + naming + specs</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#6DB36B"/>
+      </g>
+      <g transform="translate(376 390)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#6DB36B"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">6</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Animation</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: picture-locked scenes</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: 3 motion levels + hero shots</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#6DB36B"/>
+      </g>
+      <g transform="translate(688 390)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#6DB36B"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">7</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Edit &amp; sound</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: master + stems + SRT</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: −14 LUFS · −1 dBTP · no dead air</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#6DB36B"/>
+      </g>
+      <g transform="translate(1000 390)">
+        <rect width="292" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#CFE9E4"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">8</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">QC</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: QA report + scorecard</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: ≥ 80/100 and zero hard fails</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#CFE9E4"/>
+      </g>
+      <g transform="translate(1312 390)">
+        <rect width="224" height="140" rx="18" fill="#0F2148" stroke="#2A4270"/>
+        <circle cx="34" cy="36" r="19" fill="#CFE9E4"/><text x="34" y="42" text-anchor="middle" fill="#081126" font-size="16" font-weight="800">9</text>
+        <text x="66" y="42" fill="#FFF8E1" font-size="21" font-weight="700">Package</text>
+        <text x="24" y="78" fill="#CFE9E4" font-size="14">Artifact: title + thumb + metadata</text>
+        <text x="24" y="102" fill="#9FB4D4" font-size="14">Gate: mobile test + honest promise</text>
+        <rect x="24" y="116" width="54" height="4" rx="2" fill="#CFE9E4"/>
+      </g>
+    </g>
+
+    <!-- connectors row 1 -->
+    <g stroke="#F4B942" stroke-width="2.5" fill="none" opacity="0.65" stroke-linecap="round">
+      <path d="M356 266 L370 266 M364 260 L370 266 L364 272"/>
+      <path d="M668 266 L682 266 M676 260 L682 266 L676 272"/>
+      <path d="M980 266 L994 266 M988 260 L994 266 L988 272"/>
+      <path d="M1292 266 L1306 266 M1300 260 L1306 266 L1300 272"/>
+    </g>
+    <!-- connectors row 2 -->
+    <g stroke="#6DB36B" stroke-width="2.5" fill="none" opacity="0.65" stroke-linecap="round">
+      <path d="M356 460 L370 460 M364 454 L370 460 L364 466"/>
+      <path d="M668 460 L682 460 M676 454 L682 460 L676 466"/>
+      <path d="M980 460 L994 460 M988 454 L994 460 L988 466"/>
+      <path d="M1292 460 L1306 460 M1300 454 L1306 460 L1300 466"/>
+    </g>
+
+    <text x="800" y="560" text-anchor="middle" fill="#7F94B5" font-size="14" letter-spacing="1.1">STORY → SCRIPT → ANIMATIC → ASSETS → ANIMATION → SOUND → QC → PACKAGE → LEARN</text>
+  </g>
+</svg>

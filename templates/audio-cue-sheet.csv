@@ -1,0 +1,6 @@
+cue_id,start_sec,duration_sec,type,speaker,text_or_action,emotion,voice_direction,ambience,music,sfx,loudness_note
+A001,0.0,6.0,narration,NARRATOR,Cold-open question about the three chicks left alone,hushed urgency,"Warm, low, slow; pause before the question","Storm wind, low drone, rain, distant thunder",Threat pulse -24 LUFS,,Thunder accent at 2.5 s; voice -16 LUFS short-term
+A002,6.0,4.0,sfx,,Leaf umbrella drifts on flood water,eerie hope,,"Storm wind, rain",,"Wind, water rush, lantern clink",Peak -8 dBFS
+A003,14.0,2.0,music_hit,,Title card hit,awe,,Rain bed,Title motif hit,Low boom + shimmer,Peak -6 dBFS; tail into main theme
+A004,16.0,12.0,narration,NARRATOR,Introduce Banshpara and Tuntuni's tiny umbrella stall,warm amusement,Smile in the voice; light pace,"Morning birds, breeze",Hero theme -22 LUFS,"Birds, distant cowbell, leaf rustle",Voice anchored; music ducks 4 dB
+A005,28.0,8.0,dialogue,TUNTUNI,Defends her small umbrellas to the laughing langurs,"earnest, bright","Quick, bright, slight breathlessness","Morning birds, light pizzicato",Hero theme -22 LUFS,"Cloth flutter, thread pull",Voice clear; leave 300 ms after line

@@ -1,0 +1,283 @@
+meta:
+  title_bn: "মধ্যরাতের খেয়া"
+  title_en: "The Midnight Ferry"
+  slug: "madhyaratrer-kheya"
+  lane: folk_horror
+  target_runtime_min: 16
+  audience: "teens_adults"
+  language: "bn"
+  logline: "A skeptical young ferryman takes a midnight ghost passenger to the abandoned ghat and uncovers the 25-year-old lie that broke his family."
+  emotional_promise: "Viewers feel a slow, wet dread, then a lump in the throat as the ghost's true need is revealed and a broken father and son finally come home."
+  theme: "Some ghosts are not hunting us; they are keeping a light on for someone who has not come home."
+  originality_note: "Original story, characters, names, and scenes; no reference material reused."
+
+hook:
+  cold_open_seconds: 14
+  title_in_seconds: 14
+  title_hold_seconds: 8
+  cold_open_image: "Midnight at an abandoned river ghat; an empty wooden ferry rocks at the steps; a brass bell rings three times; wet footprints appear on the bow and a brass lantern lights itself."
+  cold_open_question: "Who rang the third bell when no one is on the ghat?"
+  title_card_image: "The empty ferry under a huge moon, a single lit lantern on the bow, mist over black water; title in pale cream Bengali lettering."
+  first_sound_motif: "One low brass bell, then a second, then a third that hangs in the air over water."
+
+beats:
+  - id: 1
+    name: "Cold Open Omen"
+    start: "00:00"
+    end: "00:14"
+    purpose: "Show the third bell, the empty boat, the wet footprints, and the rule: row, do not ask who is behind you."
+    must_have: ["Moonlit ghat", "Empty ferry", "Third bell", "Wet footprints", "Self-lighting lantern"]
+  - id: 2
+    name: "Title Card"
+    start: "00:14"
+    end: "00:24"
+    purpose: "Name the place and the promise over living night art."
+    must_have: ["Title at 14.0 s", "Moon halo", "Mist drift", "Lantern glow"]
+  - id: 3
+    name: "Rule and World"
+    start: "00:24"
+    end: "02:00"
+    purpose: "Establish Padmar Char, the single ghat, the ferryman's route, and the four rules."
+    must_have: ["Daytime ghat and schoolboat", "Bipin ferrying passengers", "Mother's warning", "Rule list in natural dialogue"]
+  - id: 4
+    name: "Ordinary Protagonist"
+    start: "02:00"
+    end: "03:30"
+    purpose: "Show Bipin's practical life and his resentment toward his father, who vanished after the Moyna ferry disaster."
+    must_have: ["Bipin mending a rope", "Father's old ferry token hidden in a tin", "Village gossip", "Storm clouds gathering"]
+  - id: 5
+    name: "Breach"
+    start: "03:30"
+    end: "05:00"
+    purpose: "Stormy midnight; the third bell rings; a woman in a white saree asks for the old ghat; Bipin takes her."
+    must_have: ["Third bell", "White saree + brass lantern", "Wet coin fare", "Bipin avoids looking at her face"]
+  - id: 6
+    name: "Clue Trail and Fear"
+    start: "05:00"
+    end: "07:30"
+    purpose: "The passenger knows the boat's name and an old knot; wet footprints stop halfway; she hums the school prayer."
+    must_have: ["She calls the ferry 'ময়না'", "Wet footprints end mid-boat", "Mustard oil and camphor smell", "Mother sees the wet coin and panics"]
+  - id: 7
+    name: "Investigation and Flashback"
+    start: "07:30"
+    end: "10:00"
+    purpose: "Bipin rows to the old ghat and finds his father alive, keeping a lantern lit over the wreck; the 25-year-old truth surfaces."
+    must_have: ["Father's hut at old ghat", "One lantern, one chair, one old school register", "Flashback: ferry capsizes, Moyna saves children, Shyamol blamed", "Father's shame"]
+  - id: 8
+    name: "Sympathetic Reveal and Race"
+    start: "10:00"
+    end: "13:00"
+    purpose: "The ghost is Moyna; she has been guiding the lantern and bringing Bipin to his father. A flood surge pushes the schoolboat toward the wreck."
+    must_have: ["Moyna's gentle reveal", "Schoolboat in trouble", "Father's lantern goes out", "Father and son row out together"]
+  - id: 9
+    name: "Atonement, Poignant Echo and CTA"
+    start: "13:00"
+    end: "16:00"
+    purpose: "They light the old ghat lamp, signal the schoolboat clear, and Moyna fades in peace. Father comes home; the ghat is renamed; the rule is reframed."
+    must_have: ["Lantern relit", "Moyna's farewell in fireflies", "Mother and father reunion", "Ghat renamed 'ময়না ঘাট'", "Third bell reframed", "সমাপ্ত + CTA"]
+
+characters:
+  - name_bn: "বিপিন"
+    name_en: "Bipin"
+    role: "hero"
+    want: "To keep his ferry running and pay off his mother's debt."
+    need: "To forgive his father and let himself be led by something he cannot explain."
+    flaw: "Stubborn skepticism; mistakes silence for guilt."
+    secret: "He still keeps his father's old ferry token in his tin box."
+    voice: "Low-mid, dry, practical; short sentences; softens only with his mother."
+    silhouette: "Lean young man in a faded green shirt, checkered lungi, red gamchha around his head, always holding a rope or oar."
+    palette: ["#6B8E3D", "#3A6B8C", "#B83B3B", "#2B2B2B"]
+    signature_prop: "Oar with a red cloth tied below the blade"
+    relationship: "Resents his missing father; protects his mother; is quietly lonely."
+  - name_bn: "ময়না"
+    name_en: "Moyna"
+    role: "ghost"
+    want: "To keep the old ghat lantern lit so no boat hits the wreck."
+    need: "To bring Bipin and Shyamol back together before the flood takes another boat."
+    flaw: "She blames herself for the children she could not save."
+    secret: "She has been refilling Shyamol's lantern oil for years and guiding lost boats away from the wreck."
+    voice: "Soft, close, breathy, slow; almost a whisper; human and tired, never monstrous."
+    silhouette: "Adult woman in a plain white cotton saree with an ash-red border, dark hair in a loose bun, holding a small brass lantern."
+    palette: ["#CFE9E4", "#F4E8C1", "#7FA6B8", "#B83B3B", "#FFB347"]
+    signature_prop: "Brass lantern with a blue flame"
+    relationship: "Bipin's former schoolteacher; the person Shyamol could not save."
+  - name_bn: "শ্যামল"
+    name_en: "Shyamol"
+    role: "witness"
+    want: "To keep one lantern burning every night at the old ghat."
+    need: "To forgive himself and come home."
+    flaw: "Shame made him choose exile over explanation."
+    secret: "He has been living in a hut at the old ghat for 25 years, not dead, not gone."
+    voice: "Low, cracked, slow; long pauses; speaks in fragments."
+    silhouette: "Elderly man with white stubble, wrapped in a grey shawl, hunched beside a single lantern."
+    palette: ["#7F8C8D", "#3A3B3C", "#D9A15B", "#FFB347"]
+    signature_prop: "Old brass lantern with a repaired glass chimney"
+    relationship: "Bipin's father; Moyna's friend and failed rescuer."
+  - name_bn: "সাবিত্রী"
+    name_en: "Sabitri"
+    role: "ally"
+    want: "To keep her son away from the river on storm nights."
+    need: "To let the truth be spoken after 25 years."
+    flaw: "She hid the truth to protect Bipin from shame."
+    secret: "She knows Shyamol is alive and has been sending him mustard oil through a fisherman."
+    voice: "Warm mid, quick with worry; sharp when frightened."
+    silhouette: "Middle-aged woman in a pale blue saree, grey-streaked bun, brass nose ring."
+    palette: ["#7FA6C9", "#F4E8C1", "#B83B3B"]
+    signature_prop: "Mustard-oil tin"
+    relationship: "Bipin's mother; Shyamol's wife."
+  - name_bn: "নরেন"
+    name_en: "Naren"
+    role: "witness"
+    want: "To keep the schoolboat running despite the old wreck."
+    need: "To stop pretending the disaster was only Shyamol's fault."
+    flaw: "Gossips when nervous."
+    secret: "He was one of the children Moyna saved that night."
+    voice: "Mid-high, quick, nervous laugh; trails off."
+    silhouette: "Thin schoolmaster with a dhoti, a slate, and a bell rope in his hand."
+    palette: ["#D9A15B", "#FFF3D6", "#5C4A3A"]
+    signature_prop: "Brass school bell"
+    relationship: "Bipin's old teacher; keeper of the schoolboat."
+
+escalation_ladder: []
+
+rule_sheet:
+  - rule: "When the third bell rings after midnight, row. Do not ask who is sitting behind you."
+    surface_meaning: "The third bell means a ghost has boarded; row and keep your eyes forward or it will take you."
+    hidden_meaning: "The third bell is Moyna's old school bell asking for passage; looking back would break the one journey she can still make."
+  - rule: "Never take a wet coin as fare."
+    surface_meaning: "A wet coin comes from a drowned passenger; taking it brings bad luck."
+    hidden_meaning: "The wet coin is an old ferry token from the Moyna school trip; accepting it means accepting the unfinished journey."
+  - rule: "Never row past the old ghat after dark."
+    surface_meaning: "The old ghat is haunted by the children who drowned."
+    hidden_meaning: "The old ghat is where Shyamol keeps the warning lantern for the wreck; passing it in the dark is how boats hit the wreck."
+
+clue_payoff_ledger:
+  - clue: "The brass bell rings by itself before the passenger arrives"
+    planted_at: "00:05, cold open"
+    setup_as: "ghost omen"
+    payoff: "It is the school bell Moyna rang to gather children; she rings it to ask for passage"
+    paid_at: "10:40, reveal"
+  - clue: "Passenger calls the ferry by its old name, 'ময়না'"
+    planted_at: "05:10, mid-river"
+    setup_as: "eerie knowledge"
+    payoff: "Moyna was the teacher who sailed on the school ferry named after her; the boat was renamed after the disaster"
+    paid_at: "09:50, father's confession"
+  - clue: "Wet coin with a small boat punched through it"
+    planted_at: "04:30, fare handover"
+    setup_as: "supernatural warning"
+    payoff: "It is a school-trip ferry token from 25 years ago; Shyamol recognizes it and breaks down"
+    paid_at: "10:05, father's hut"
+  - clue: "Smell of mustard oil and camphor"
+    planted_at: "03:50, passenger boards"
+    setup_as: "ghostly sensory detail"
+    payoff: "Moyna's lantern used mustard oil and camphor; she has been refilling Shyamol's lantern for years"
+    paid_at: "12:10, lantern goes out"
+  - clue: "Wet footprints stop halfway across the boat"
+    planted_at: "04:10, Bipin looks down"
+    setup_as: "ghost cannot cross water"
+    payoff: "She never reached the far bank; her unfinished task is to guide boats, not to cross"
+    paid_at: "11:20, her true need"
+  - clue: "Passenger asks if 'the boy who ties the knot still rows'"
+    planted_at: "05:40, quiet question"
+    setup_as: "eerie familiarity"
+    payoff: "Shyamol taught Bipin that knot; she has been watching over the father and son"
+    paid_at: "09:30, father's hut"
+  - clue: "Mother sends mustard oil with a fisherman every new moon"
+    planted_at: "06:50, Sabitri hides a tin"
+    setup_as: "mother's superstition"
+    payoff: "She has been keeping Shyamol's lantern alive without telling Bipin"
+    paid_at: "13:40, family reunion"
+
+point_of_view_flip:
+  threat_frame: "A drowned woman in white boards the ferry; wet footprints, cold breath, a wet coin, and a rule warning the living not to look at her."
+  human_detail: "She asks about a boy who ties knots, hums a school prayer, and carries a lantern that smells of mustard oil and camphor."
+  compassionate_reframe: "She is not asking for a ride home. She is guiding a broken father and son back to each other and keeping a light on for every boat that has not come home."
+
+color_script:
+  - act: "1 Omen / Night Ghat"
+    dominant: "Midnight navy #0E2461"
+    support: "River blue #325BAD + shadow green #1F4A44"
+    accent: "Moon cream #F4E8C1 + lantern amber #FFB347 + ghost cyan #CFE9E4"
+    practical_light: "Moon halo, single brass lantern"
+  - act: "2 Daytime Village"
+    dominant: "Faded warm green #5F8A5A"
+    support: "Dusty gold #D9A15B + river blue #6FA8C9"
+    accent: "Ash red #B83B3B + cream #F4E8C1"
+    practical_light: "Soft overcast daylight; slightly desaturated, like a memory"
+  - act: "3 Storm / Old Ghat"
+    dominant: "Ink blue #17378B"
+    support: "Wet timber #3A3B3C + night foliage #1F4A44"
+    accent: "Lantern amber #FFB347 + ghost cyan #CFE9E4"
+    practical_light: "Lantern pool, blue ghost flame"
+  - act: "4 Dawn / Home"
+    dominant: "Peach dawn #F2B880"
+    support: "Soft green #6DB36B + pale blue #9CC9E8"
+    accent: "Cream #FFF3D6 + one lingering amber lantern"
+    practical_light: "Rising sun, one lantern still lit"
+
+audio_plan:
+  narrator_voice: "Low, measured Bengali storyteller; 52–58 words/min; close and restrained; slows before each reveal."
+  character_voices:
+    - "Bipin: low-mid, dry, practical, short sentences."
+    - "Moyna: soft, close, breathy, slow, human; light plate reverb."
+    - "Shyamol: low, cracked, slow, long pauses."
+    - "Sabitri: warm mid, quick with worry."
+    - "Naren: mid-high, nervous, quick."
+  ghost_voice: "Soft, close, almost whispered, tired and gentle; no monster growl, no pitch-shift."
+  music_palette: ["Low tanpura drone", "Bowed strings", "Sparse dotara", "Low bansuri", "Frame drum", "Bowed metal / waterphone", "Breathy pads"]
+  motifs:
+    - "Three-bell motif: one low bell, a second, a third that hangs"
+    - "Moyna's lantern motif: solo low flute over a suspended string cluster"
+    - "Bipin's rope motif: dry plucked dotara, practical and grounded"
+    - "Reveal motif: the lantern motif resolves into a warm major chord"
+  key_sound_motif: "Three brass-bell strikes with a long tail over water"
+  final_song_or_echo: "No song; final narration reframes the third bell over returning warm theme and river ambience"
+  loudness_target: "-14 LUFS integrated, <= -1.0 dBTP, LRA 5-7 LU"
+  dead_air_rule: "No gap > 1.2 s; continuous ambience/music bed"
+
+hero_shots:
+  - id: "H1"
+    time: "00:05"
+    description: "Cold open: empty ferry, third bell, wet footprints appear one by one, lantern lights itself."
+    why_it_stuns: "Pure atmosphere and suggestion; no monster shown."
+  - id: "H2"
+    time: "04:00"
+    description: "Moyna boards in the rain; Bipin sees her only as a white saree and brass lantern in the corner of his eye."
+    why_it_stuns: "Suspense staged through reflection, lantern glow, and what the camera refuses to show."
+  - id: "H3"
+    time: "09:30"
+    description: "The old ghat hut reveal: one lantern, one chair, an old man with Bipin's exact knot-tying habit."
+    why_it_stuns: "Emotional turn from ghost story to family tragedy in one image."
+  - id: "H4"
+    time: "12:20"
+    description: "Flood surge: the schoolboat drifts toward the wreck; Shyamol's lantern dies; Bipin lights the old ghat lamp and signals with Moyna's blue flame."
+    why_it_stuns: "Three layers of action, light, and water converging in the storm."
+  - id: "H5"
+    time: "14:40"
+    description: "Moyna's farewell: she stands at the bow, smiles at Bipin and Shyamol, and dissolves into fireflies as the dawn lantern burns warm."
+    why_it_stuns: "Quiet emotional release after the storm; the ghost's cyan light finally turns warm."
+
+packaging:
+  title_variants:
+    - "মধ্যরাতের খেয়া | শেষ নৌকায় অচেনা যাত্রী | নতুন ভৌতিক গল্প ২০২৭"
+    - "তিন নম্বর ঘণ্টা বাজলেই নৌকায় কেউ ওঠে | শেষ খেয়াঘাটের রহস্য | Bangla Bhuter Golpo"
+    - "মধ্যরাতের খেয়া | ২৫ বছর ধরে একটা লণ্ঠন জ্বালিয়ে রাখা লোকটা কে? | ভৌতিক গল্প ২০২৭"
+  thumbnail_concepts:
+    - "A: Bipin in foreground looking at a white-saried woman with a brass lantern standing at the bow of a ferry; huge moon and navy river behind; one glowing red bindi or saree border."
+    - "B: Extreme close-up of a brass bell ringing, wet footprints on wood, and a ghostly pale hand holding a lantern in the background."
+    - "C: Split poster: stormy ferry on top, warm dawn lantern and father-son silhouette below."
+  thumbnail_text_bn: "তিন নম্বর ঘণ্টা\nকার জন্য?"
+  description_hook_bn: "রাত বারোটা। ঘাটে কেউ নেই। তবু নৌকার মাঝি তিনবার ঘণ্টা বাজল। আর তারপর... নৌকার পাটাতনে ভেজা পায়ের ছাপ।"
+  moral_or_question_bn: "উত্তর আছে গল্পের শেষে। শেষ পর্যন্ত দেখুন, তারপর জানান — আপনি হলে তিন নম্বর ঘণ্টায় নৌকা বাইতেন?"
+  tags: ["ভৌতিক গল্প", "ভূতের গল্প", "নতুন ভৌতিক গল্প ২০২৭", "bangla bhuter golpo", "bhuter golpo 2027", "bangla horror story", "bengali ghost story", "bangla cartoon", "bangla animation", "রহস্যের গল্প", "গ্রামের ভৌতিক গল্প", "মধ্যরাতের খেয়া", "bangla cartoon story", "horror cartoon bangla", "নদীর গল্প"]
+  chapters: ["0:00 মাঝরাতের ঘণ্টা", "0:14 শিরোনাম", "0:24 পদ্মার চর", "2:00 বাবার পুরোনো টোকেন", "3:30 তিন নম্বর ঘণ্টা", "5:00 ভেজা পায়ের ছাপ", "7:30 পুরোনো ঘাট", "10:00 সত্যি কথা", "12:20 ঝড়ের স্রোত", "14:40 বিদায়", "15:20 শেষ কথা"]
+  shorts_concepts:
+    - "Cold open: 20 s of third bell, wet footprints, lantern lighting itself; cut before the passenger appears."
+    - "Clue sequence: 30 s of the wet coin, the boat's old name, and the footprints stopping halfway; ends on 'who is she?'"
+    - "Final line: 15 s of Moyna's farewell + the reframed third-bell narration; emotional loop."
+  end_screen_suggestion: "Same-lane folk horror with a different landmark and ghost need; subscribe card over the dawn ghat."
+
+qa:
+  target_score: 80
+  hard_fails: []
+  notes: "Story bible only; no film has been produced from this example."

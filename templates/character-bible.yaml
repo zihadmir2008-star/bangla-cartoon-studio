@@ -1,0 +1,57 @@
+# Character Bible — [Character Name]
+# Copy for each speaking lead, supporting character, and the ghost.
+
+identity:
+  name_bn: ""
+  name_en: ""
+  pronunciation: ""
+  role: ""                # hero | partner | ally | trickster | antagonist | witness | ghost
+  species_or_age: ""
+  story_function: ""      # what pressure/information/theme this character carries
+  relationship_to_hero: ""
+
+design:
+  silhouette_one_line: ""
+  shape_language: ""      # round | wedge | teardrop | tall oval | pear | heavy
+  head_to_body_ratio: ""
+  eye_shape_and_colour: ""
+  brow_style: ""
+  beak_snout_or_face: ""
+  hands_wings_or_paws: ""
+  costume: ""
+  signature_prop: ""
+  secondary_motion: []    # feathers, tail, scarf, saree hem, hair, shawl
+  palette_hex: []         # 4-6 hex codes with body-part mapping
+  scale_against_hero: ""
+
+model_sheet:
+  approved_file: ""
+  views: ["front", "three_quarter", "side", "back"]
+  expressions: ["neutral", "joy", "fear", "determination", "sadness", "surprise"]
+  poses: ["idle", "action", "reaction", "signature"]
+  mouth_chart: ["closed", "small_open", "wide_open", "round", "smile", "frown"]
+  prop_sheet_file: ""
+
+animation:
+  rig_notes: ""
+  mouth_set: ""
+  blink_cycle_seconds: 4
+  breathing_cycle_seconds: 3
+  signature_gesture: ""
+  do_not_change: []       # eye colour, missing tooth, shawl side, tail length, etc.
+
+voice:
+  voice_id_or_actor: ""
+  pitch: ""
+  tempo: ""
+  texture: ""
+  verbal_habit: ""
+  avoid: []
+  sample_lines: []
+
+continuity:
+  scenes_appearing: []
+  costume_changes: []
+  prop_changes: []
+  approved_by: ""
+  date: ""

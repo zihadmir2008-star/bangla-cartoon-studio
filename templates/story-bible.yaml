@@ -1,0 +1,198 @@
+# Story Bible — [Film Title]
+# Copy this file into 01_story/story-bible.yaml and fill every field before scripting.
+# All timestamps are planning targets; lock exact times in the animatic.
+
+meta:
+  title_bn: ""
+  title_en: ""
+  slug: ""
+  lane: fable            # fable | folk_horror
+  target_runtime_min: 22
+  audience: "family"     # family | teens_adults | all_ages
+  language: "bn"
+  logline: ""            # 25 words max: protagonist + goal + obstacle + emotional cost
+  emotional_promise: ""
+  theme: ""
+  originality_note: "Original story and characters; no reference names, scenes, or dialogue reused."
+
+hook:
+  cold_open_seconds: 14
+  title_in_seconds: 14
+  title_hold_seconds: 6
+  cold_open_image: ""
+  cold_open_question: ""
+  title_card_image: ""
+  first_sound_motif: ""
+
+# FABLE: 8 beats. HORROR: 9 beats. Delete or add rows to match the lane.
+beats:
+  - id: 1
+    name: "Cold Open"
+    start: "00:00"
+    end: "00:14"
+    purpose: ""
+    must_have: []
+  - id: 2
+    name: "Title Card"
+    start: "00:14"
+    end: "00:20"
+    purpose: ""
+    must_have: []
+  - id: 3
+    name: "Ordinary World and Bond"
+    start: "00:20"
+    end: "03:00"
+    purpose: ""
+    must_have: []
+  - id: 4
+    name: "Disruption"
+    start: "03:00"
+    end: "05:30"
+    purpose: ""
+    must_have: []
+  - id: 5
+    name: "Escalation"
+    start: "05:30"
+    end: "15:00"
+    purpose: ""
+    must_have: []
+  - id: 6
+    name: "Dark Night"
+    start: "15:00"
+    end: "17:00"
+    purpose: ""
+    must_have: []
+  - id: 7
+    name: "Clever Turn"
+    start: "17:00"
+    end: "21:00"
+    purpose: ""
+    must_have: []
+  - id: 8
+    name: "Payoff, Moral, CTA"
+    start: "21:00"
+    end: "24:00"
+    purpose: ""
+    must_have: []
+
+characters:
+  - name_bn: ""
+    name_en: ""
+    role: ""             # hero | partner | ally | trickster | antagonist | witness | ghost
+    want: ""
+    need: ""
+    flaw: ""
+    secret: ""
+    voice: ""
+    silhouette: ""
+    palette: []          # e.g. ["#2E7D4F", "#F4B942", "#D6453D"]
+    signature_prop: ""
+    relationship: ""
+
+# FABLE: escalation ladder. HORROR: use rule_sheet instead.
+escalation_ladder:
+  - trial: 1
+    attacker_or_obstacle: ""
+    tactic: ""
+    counter_tactic: ""
+    what_changes: ""
+  - trial: 2
+    attacker_or_obstacle: ""
+    tactic: ""
+    counter_tactic: ""
+    what_changes: ""
+  - trial: 3
+    attacker_or_obstacle: ""
+    tactic: ""
+    counter_tactic: ""
+    what_changes: ""
+
+# HORROR: one primary rule + two supporting rules; surface vs hidden meaning.
+rule_sheet:
+  - rule: ""
+    surface_meaning: ""
+    hidden_meaning: ""
+  - rule: ""
+    surface_meaning: ""
+    hidden_meaning: ""
+  - rule: ""
+    surface_meaning: ""
+    hidden_meaning: ""
+
+# Every clue must have a payoff; every payoff must have an earlier clue.
+clue_payoff_ledger:
+  - clue: ""
+    planted_at: ""
+    setup_as: ""         # joke | decoration | quirk | warning | ordinary detail
+    payoff: ""
+    paid_at: ""
+  - clue: ""
+    planted_at: ""
+    setup_as: ""
+    payoff: ""
+    paid_at: ""
+
+# For folk horror: threat frame -> human detail -> compassionate reframe.
+point_of_view_flip:
+  threat_frame: ""
+  human_detail: ""
+  compassionate_reframe: ""
+
+color_script:
+  - act: "1 Ordinary World"
+    dominant: ""
+    support: ""
+    accent: ""
+    practical_light: ""
+  - act: "2 Disruption"
+    dominant: ""
+    support: ""
+    accent: ""
+    practical_light: ""
+  - act: "3 Night / Separation"
+    dominant: ""
+    support: ""
+    accent: ""
+    practical_light: ""
+  - act: "4 Climax / Dawn"
+    dominant: ""
+    support: ""
+    accent: ""
+    practical_light: ""
+
+audio_plan:
+  narrator_voice: ""
+  character_voices: []
+  ghost_voice: ""
+  music_palette: []
+  motifs: []
+  key_sound_motif: ""
+  final_song_or_echo: ""
+  loudness_target: "-14 LUFS integrated, <= -1.0 dBTP, LRA 5-7 LU"
+  dead_air_rule: "No gap > 1.2 s; continuous ambience/music bed"
+
+hero_shots:
+  - id: ""
+    time: ""
+    description: ""
+    why_it_stuns: ""
+  - id: ""
+    time: ""
+    description: ""
+    why_it_stuns: ""
+
+packaging:
+  title_variants: []
+  thumbnail_concepts: []
+  thumbnail_text_bn: ""
+  description_hook_bn: ""
+  moral_or_question_bn: ""
+  tags: []
+  chapters: []
+  shorts_concepts: []
+  end_screen_suggestion: ""
+
+qa:
+  target_score: 80
+  hard_fails: []
+  notes: ""
